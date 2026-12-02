@@ -6,9 +6,9 @@ queue_rules:
     queue_conditions:
       - "#approved-reviews-by>=1"
       - -label~=(do-not-merge)
-      - check-success=build
-      - check-success=package-js
-      - check-success=package-python
+      - status-success=build
+      - status-success=package-js
+      - status-success=package-python
     merge_method: squash
     commit_message_format:
       title: pr-title
@@ -21,9 +21,9 @@ pull_request_rules:
     conditions:
       - "#approved-reviews-by>=1"
       - -label~=(do-not-merge)
-      - check-success=build
-      - check-success=package-js
-      - check-success=package-python
+      - status-success=build
+      - status-success=package-js
+      - status-success=package-python
   - name: Auto-approve self-authored mvc-bot PRs
     conditions:
       - author=mvc-bot
