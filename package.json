@@ -51,13 +51,13 @@
   "devDependencies": {
     "@aws-cdk/integ-runner": "2.208.0",
     "@aws-cdk/integ-tests-alpha": "2.269.0-alpha.0",
-    "@aws-sdk/client-cloudwatch": "^3.1185.0",
-    "@aws-sdk/client-dynamodb": "^3.1185.0",
-    "@aws-sdk/client-ec2": "^3.1185.0",
-    "@aws-sdk/client-eventbridge": "^3.1185.0",
-    "@aws-sdk/client-secrets-manager": "^3.1185.0",
-    "@aws-sdk/client-ssm": "^3.1185.0",
-    "@aws-sdk/lib-dynamodb": "^3.1185.0",
+    "@aws-sdk/client-cloudwatch": "^3.1186.0",
+    "@aws-sdk/client-dynamodb": "^3.1186.0",
+    "@aws-sdk/client-ec2": "^3.1186.0",
+    "@aws-sdk/client-eventbridge": "^3.1186.0",
+    "@aws-sdk/client-secrets-manager": "^3.1186.0",
+    "@aws-sdk/client-ssm": "^3.1186.0",
+    "@aws-sdk/lib-dynamodb": "^3.1186.0",
     "@commitlint/cli": "^20.1.0",
     "@commitlint/config-conventional": "^20.0.0",
     "@stylistic/eslint-plugin": "^2",
@@ -93,10 +93,10 @@
     "constructs": "^10.5.1"
   },
   "dependencies": {
-    "@mavogel/mvc-projen": "^0.0.84",
+    "@mavogel/mvc-projen": "^0.0.85",
     "cdk-nag": "^3.0.1",
     "constructs": "^10.5.1",
-    "node-html-parser": "^9.0.15"
+    "node-html-parser": "^9.0.16"
   },
   "bundledDependencies": [
     "node-html-parser"
