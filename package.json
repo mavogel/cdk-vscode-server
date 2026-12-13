@@ -96,7 +96,7 @@
     "@mavogel/mvc-projen": "^0.0.85",
     "cdk-nag": "^3.0.1",
     "constructs": "^10.5.1",
-    "node-html-parser": "^9.0.20"
+    "node-html-parser": "^9.0.21"
   },
   "bundledDependencies": [
     "node-html-parser"
