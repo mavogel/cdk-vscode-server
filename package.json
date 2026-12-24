@@ -51,13 +51,13 @@
   "devDependencies": {
     "@aws-cdk/integ-runner": "2.210.1",
     "@aws-cdk/integ-tests-alpha": "2.269.0-alpha.0",
-    "@aws-sdk/client-cloudwatch": "^3.1196.0",
-    "@aws-sdk/client-dynamodb": "^3.1196.0",
-    "@aws-sdk/client-ec2": "^3.1196.0",
-    "@aws-sdk/client-eventbridge": "^3.1196.0",
-    "@aws-sdk/client-secrets-manager": "^3.1196.0",
-    "@aws-sdk/client-ssm": "^3.1196.0",
-    "@aws-sdk/lib-dynamodb": "^3.1196.0",
+    "@aws-sdk/client-cloudwatch": "^3.1197.0",
+    "@aws-sdk/client-dynamodb": "^3.1197.0",
+    "@aws-sdk/client-ec2": "^3.1197.0",
+    "@aws-sdk/client-eventbridge": "^3.1197.0",
+    "@aws-sdk/client-secrets-manager": "^3.1197.0",
+    "@aws-sdk/client-ssm": "^3.1197.0",
+    "@aws-sdk/lib-dynamodb": "^3.1197.0",
     "@commitlint/cli": "^20.1.0",
     "@commitlint/config-conventional": "^20.0.0",
     "@stylistic/eslint-plugin": "^2",
@@ -79,7 +79,7 @@
     "jest": "^30.5.2",
     "jest-junit": "^17",
     "jsii": "~6.0.0",
-    "jsii-diff": "^1.500.0",
+    "jsii-diff": "^1.501.0",
     "jsii-docgen": "^10.5.0",
     "jsii-pacmak": "^1.145.0",
     "jsii-rosetta": "~6.0.0",
@@ -96,7 +96,7 @@
     "@mavogel/mvc-projen": "^0.0.90",
     "cdk-nag": "^3.0.1",
     "constructs": "^10.5.1",
-    "node-html-parser": "^9.0.22"
+    "node-html-parser": "^9.0.23"
   },
   "bundledDependencies": [
     "node-html-parser"
