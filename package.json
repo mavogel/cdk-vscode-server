@@ -84,7 +84,7 @@
     "jsii-pacmak": "^1.145.0",
     "jsii-rosetta": "~6.0.0",
     "projen": "^0.104.27",
-    "ts-jest": "^29.4.15",
+    "ts-jest": "^29.4.16",
     "ts-node": "^10.9.2",
     "typescript": "^6.0.2"
   },
